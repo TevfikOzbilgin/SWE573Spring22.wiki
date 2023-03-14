@@ -1,12 +1,9 @@
 
 # Requirements Document of timeCircle
 
-***
-
 
 - [x] Create the draft requirements
 - [ ] Complete it before the class on March 14th
-
 
 ***
 
@@ -18,21 +15,10 @@
 
 The document is being prepared to show the requirements of the project using EARS template and MOSCOW technique.
 
-Template:
 
-Requirement Number
-
-Description
-
-Responsible Person
-
-Version
-
-Date
-
-Completion
 
 ***
+## Requirements
 
 ###### R91
 > If the user is not registered to timeCircle then the user is asked to create new user first via clicking the button.
