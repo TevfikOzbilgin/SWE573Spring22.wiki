@@ -41,6 +41,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R92
@@ -50,6 +53,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R93
@@ -59,6 +65,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R01
@@ -68,6 +77,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R02
@@ -77,6 +89,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R03
@@ -86,6 +101,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R04
@@ -95,6 +113,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R05
@@ -104,6 +125,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R06
@@ -113,6 +137,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R07
@@ -122,12 +149,22 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R08
 > Events in timeCircle should should allow user to tag other users.
+
 > Tevfik Özbilgin
+
 > v1.0
+
+> 13.03.23
+
+> not completed
+
 
 
 
@@ -138,6 +175,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R10
@@ -147,6 +187,9 @@ Completion
 
 > v1.0
 
+> 13.03.23
+
+> not completed
 
 
 ###### R11
@@ -155,3 +198,7 @@ Completion
 > Tevfik Özbilgin
 
 > v1.0
+
+> 13.03.23
+
+> not completed
