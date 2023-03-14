@@ -3,10 +3,6 @@
 
 ***
 
-###### Attention!
-This section is not completed.
-Working with this incomplete document could create difficulties due other tasks in the project.
-Plesase wait this document to get ready.
 
 - [x] Create the draft requirements
 - [ ] Complete it before the class on March 14th
@@ -14,7 +10,11 @@ Plesase wait this document to get ready.
 
 ***
 
-###### About This Document
+## About This Document
+
+###### Project Information
+###### Goals and Objectives
+###### Assumptions and Constraints
 
 The document is being prepared to show the requirements of the project using EARS template and MOSCOW technique.
 
