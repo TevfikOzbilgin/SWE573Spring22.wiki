@@ -267,9 +267,8 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-
 ###### R09
-> Events in timeCircle should should allow user to express their feelings from a set of emojies.
+> Events could allow user to express their feelings from a set of emojies.
 
 > @TevfikOzbilgin
 
@@ -280,8 +279,9 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
+
 ###### R10
-> Events in timeCircle should should allow user to blog their momories.
+> Events could allow user to blog their momories.
 
 > @TevfikOzbilgin
 
@@ -293,7 +293,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R11
-> Events in timeCircle should should allow user to express 'how you feel about it now?' from a set of emojies.
+> Events could allow user to express 'how you feel about it now?' from a set of emojies.
 
 > @TevfikOzbilgin
 
@@ -303,8 +303,93 @@ The document is being prepared to show the requirements of the project using EAR
 
 > not completed
 
-###### R05
-> timeCircle should have comments for the events.
+
+
+###### R92
+> Users must be able to respond to events.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R92
+> Users must be able to follow other users by using follow button.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+###### R92
+> Users must be able to search for other users on searchbox.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R92
+> Users must be able to search for events by keywords on searchbox.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R92
+> Users must be able to like events by using like button.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R92
+> Users must see their own events using my stories feature.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R92
+> Users must be able to report unwanted content by using 'report event' button.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R92
+> If an event get 5 reports then timeCircle blocks the owner of that event.
 
 > @TevfikOzbilgin
 
