@@ -20,7 +20,7 @@ The document is being prepared to show the requirements of the project using EAR
 #### Section 1: Registration & Login
 ***
 ###### R101
-> When user lands to the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
+> When user lands on the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
 
 > @TevfikOzbilgin
 
