@@ -21,6 +21,9 @@ The document is being prepared to show the requirements of the project using EAR
 ## Requirements
 
 
+## Registration:
+
+
 ###### R90
 > When user lands to the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
 
@@ -60,8 +63,20 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-
 ###### R93
+> When user wants to edit user info, timeCircle gets new user info on edit user info page.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R94
 > If the user is already registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
 
 > @TevfikOzbilgin
@@ -73,7 +88,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R94
+###### R95
 > While the user is logged in, the user should reach all the stroies and users in timeCircle.
 
 > @TevfikOzbilgin
@@ -85,7 +100,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-##User
+## User:
 
 ###### R40
 > timeCircle must store user information consist of name, surname, user name and email.
@@ -125,6 +140,20 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
+
+###### R71
+> Every event must have one title.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
 ###### R03
 > timeCircle should store multiple pictures for a single event.
 
@@ -138,7 +167,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R04
-> Every event in timeCircle must have at least one location information.
+> Every event must have at least one location information.
 
 > @TevfikOzbilgin
 
@@ -149,8 +178,10 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R05
-> timeCircle should have comments for the events.
+
+
+###### R06
+> Every event in timeCircle must have at least one time information.
 
 > @TevfikOzbilgin
 
@@ -162,7 +193,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R06
-> Every event in timeCircle must have an exact time information.
+> Events must store and show voice records if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -173,8 +204,46 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
+###### R06
+> Events must store and show videos if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R06
+> Events must store and show pictures if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R06
+> Events must store and show sketches if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
 ###### R07
-> Every event in timeCircle should show age information.
+> Events could store and show age information if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -186,7 +255,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R08
-> Events in timeCircle should should allow user to tag other users.
+> Events in timeCircle should allow user to tag other users.
 
 > @TevfikOzbilgin
 
@@ -225,6 +294,17 @@ The document is being prepared to show the requirements of the project using EAR
 
 ###### R11
 > Events in timeCircle should should allow user to express 'how you feel about it now?' from a set of emojies.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+###### R05
+> timeCircle should have comments for the events.
 
 > @TevfikOzbilgin
 
