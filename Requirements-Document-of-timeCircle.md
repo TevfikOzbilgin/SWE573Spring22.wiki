@@ -27,8 +27,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
 
+> registration, login
 
 
 ###### R02
@@ -40,8 +41,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
 
+> registration
 
 
 ###### R03
@@ -53,7 +55,10 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> registration
+
 
 
 ###### R04
@@ -65,12 +70,13 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
 
+> user info, user page
 
 
 ###### R05
-> If the user is already registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
+> If the user is already registered then is asked to login using user name and password.
 
 > @TevfikOzbilgin
 
@@ -78,7 +84,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> registration, login
 
 
 ###### R06
@@ -90,8 +98,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
 
+> registration, login
 
 
 ###### R07
@@ -103,7 +112,10 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user information
+
 
 
 ###### R08
@@ -115,8 +127,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
 
+> user information, picture
 
 
 ###### R09
@@ -128,8 +141,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
 
+> user, event, multiple events
 
 
 ###### R10
@@ -141,7 +155,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, title
 
 
 
@@ -154,7 +170,10 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, picture
+
 
 
 ###### R12
@@ -166,7 +185,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, location
 
 
 
@@ -179,7 +200,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, time
 
 
 ###### R14
@@ -191,7 +214,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, voice record
 
 
 ###### R15
@@ -203,8 +228,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
 
+> event, video
 
 
 ###### R16
@@ -216,7 +242,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, picture
 
 
 ###### R17
@@ -228,7 +256,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, sketch
 
 
 
@@ -241,7 +271,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, age
 
 
 ###### R19
@@ -253,7 +285,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, tag
 
 
 
@@ -266,7 +300,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, feeling
 
 
 
@@ -279,7 +315,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, blog
 
 
 ###### R22
@@ -291,7 +329,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, feeling
 
 
 
@@ -304,7 +344,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> event, respond
 
 
 ###### R24
@@ -316,7 +358,11 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user, follow
+
+
 
 ###### R25
 > Users must be able to search for other users on searchbox.
@@ -327,7 +373,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user, search, search user
 
 
 ###### R26
@@ -339,7 +387,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user, search, search event
 
 
 ###### R27
@@ -351,7 +401,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user, like
 
 
 ###### R28
@@ -363,7 +415,10 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user, myStories
+
 
 
 ###### R29
@@ -375,7 +430,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user, event, report
 
 
 ###### R30
@@ -387,4 +444,6 @@ The document is being prepared to show the requirements of the project using EAR
 
 > 13.03.23
 
-> not completed
+> completed
+
+> user, block
