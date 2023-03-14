@@ -17,7 +17,7 @@ The document is being prepared to show the requirements of the project using EAR
 ***
 ## Requirements
 
-
+#### Section 1: Registration % Login
 ###### R01
 > When user lands to the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
 
@@ -103,6 +103,7 @@ The document is being prepared to show the requirements of the project using EAR
 > registration, login
 
 
+#### Section 2: User
 ###### R07
 > timeCircle must store user information consist of name, surname, user name and email.
 
@@ -132,6 +133,8 @@ The document is being prepared to show the requirements of the project using EAR
 > user information, picture
 
 
+
+#### Section 3: Event
 ###### R09
 > timeCircle must store dates of multiple events for a single user.
 
@@ -349,6 +352,7 @@ The document is being prepared to show the requirements of the project using EAR
 > event, respond
 
 
+#### Section 4: Features
 ###### R24
 > Users must be able to follow other users by using follow button.
 
@@ -420,7 +424,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user, myStories
 
 
-
+#### Section 5: Misuse
 ###### R29
 > Users must be able to report unwanted content by using 'report event' button.
 
