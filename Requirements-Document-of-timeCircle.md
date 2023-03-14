@@ -2,9 +2,6 @@
 # Requirements Document of timeCircle
 
 
-- [x] Create the draft requirements
-- [ ] Complete it before the class on March 14th
-
 ***
 
 ## About This Document
@@ -21,10 +18,7 @@ The document is being prepared to show the requirements of the project using EAR
 ## Requirements
 
 
-## Registration:
-
-
-###### R90
+###### R01
 > When user lands to the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
 
 > @TevfikOzbilgin
@@ -37,8 +31,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-
-###### R91
+###### R02
 > If the user is not registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
 
 > @TevfikOzbilgin
@@ -51,7 +44,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R92
+###### R03
 > While registration the user must provide name, surname, email, password informations in the correct lines of the registration page.
 
 > @TevfikOzbilgin
@@ -63,7 +56,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R93
+###### R04
 > When user wants to edit user info, timeCircle gets new user info on edit user info page.
 
 > @TevfikOzbilgin
@@ -76,7 +69,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R94
+###### R05
 > If the user is already registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
 
 > @TevfikOzbilgin
@@ -88,149 +81,8 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R95
+###### R06
 > While the user is logged in, the user should reach all the stroies and users in timeCircle.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-## User:
-
-###### R40
-> timeCircle must store user information consist of name, surname, user name and email.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-###### R41
-> User could upload their personal photos to their profile.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-## Event:
-
-###### R70
-> timeCircle must store dates of multiple events for a single user.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-
-###### R71
-> Every event must have one title.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-
-###### R03
-> timeCircle should store multiple pictures for a single event.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-###### R04
-> Every event must have at least one location information.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-
-
-###### R06
-> Every event in timeCircle must have at least one time information.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-###### R06
-> Events must store and show voice records if provided by the user.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-###### R06
-> Events must store and show videos if provided by the user.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-
-###### R06
-> Events must store and show pictures if provided by the user.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> not completed
-
-
-###### R06
-> Events must store and show sketches if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -243,7 +95,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R07
-> Events could store and show age information if provided by the user.
+> timeCircle must store user information consist of name, surname, user name and email.
 
 > @TevfikOzbilgin
 
@@ -255,7 +107,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R08
-> Events in timeCircle should allow user to tag other users.
+> User could upload their personal photos to their profile.
 
 > @TevfikOzbilgin
 
@@ -268,7 +120,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R09
-> Events could allow user to express their feelings from a set of emojies.
+> timeCircle must store dates of multiple events for a single user.
 
 > @TevfikOzbilgin
 
@@ -281,6 +133,144 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R10
+> Every event must have one title.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R11
+> timeCircle should store multiple pictures for a single event.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R12
+> Every event must have at least one location information.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R13
+> Every event in timeCircle must have at least one time information.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R14
+> Events must store and show voice records if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R15
+> Events must store and show videos if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R16
+> Events must store and show pictures if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R17
+> Events must store and show sketches if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R18
+> Events could store and show age information if provided by the user.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R19
+> Events in timeCircle should allow user to tag other users.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R20
+> Events could allow user to express their feelings from a set of emojies.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+
+###### R21
 > Events could allow user to blog their momories.
 
 > @TevfikOzbilgin
@@ -292,7 +282,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R11
+###### R22
 > Events could allow user to express 'how you feel about it now?' from a set of emojies.
 
 > @TevfikOzbilgin
@@ -305,7 +295,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R92
+###### R23
 > Users must be able to respond to events.
 
 > @TevfikOzbilgin
@@ -317,7 +307,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R92
+###### R24
 > Users must be able to follow other users by using follow button.
 
 > @TevfikOzbilgin
@@ -328,7 +318,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 > not completed
 
-###### R92
+###### R25
 > Users must be able to search for other users on searchbox.
 
 > @TevfikOzbilgin
@@ -340,7 +330,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R92
+###### R26
 > Users must be able to search for events by keywords on searchbox.
 
 > @TevfikOzbilgin
@@ -352,7 +342,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R92
+###### R27
 > Users must be able to like events by using like button.
 
 > @TevfikOzbilgin
@@ -364,7 +354,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R92
+###### R28
 > Users must see their own events using my stories feature.
 
 > @TevfikOzbilgin
@@ -376,7 +366,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R92
+###### R29
 > Users must be able to report unwanted content by using 'report event' button.
 
 > @TevfikOzbilgin
@@ -388,7 +378,7 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R92
+###### R30
 > If an event get 5 reports then timeCircle blocks the owner of that event.
 
 > @TevfikOzbilgin
