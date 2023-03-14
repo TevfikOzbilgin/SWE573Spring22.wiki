@@ -33,20 +33,6 @@ The document is being prepared to show the requirements of the project using EAR
 > registration, login
 
 
-###### R102
-> If the user is not registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
-
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> completed
-
-> registration
-
-
 ###### R103
 > While registration the user must provide name, surname, email, password informations in the correct lines of the registration page.
 
@@ -62,18 +48,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R104
-> When user wants to edit user info, timeCircle gets new user info on edit user info page.
 
-> @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
-> completed
-
-> user info, user page
 
 
 ###### R105
@@ -133,6 +108,21 @@ The document is being prepared to show the requirements of the project using EAR
 > completed
 
 > user information, picture
+
+
+
+###### R209
+> When user wants to edit user info, timeCircle gets new user info on edit user info page.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> completed
+
+> user info, user page
 
 
 
