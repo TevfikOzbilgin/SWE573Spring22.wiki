@@ -20,8 +20,9 @@ The document is being prepared to show the requirements of the project using EAR
 ***
 ## Requirements
 
-###### R91
-> If the user is not registered to timeCircle then the user is asked to create new user first via clicking the button.
+
+###### R90
+> When user lands to the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
 
 > @TevfikOzbilgin
 
@@ -30,10 +31,25 @@ The document is being prepared to show the requirements of the project using EAR
 > 13.03.23
 
 > not completed
+
+
+
+
+###### R91
+> If the user is not registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
 
 
 ###### R92
-> When user comes into the main page, it must ask user to login or register to the system.
+> While registration the user must provide name, surname, email, password informations in the correct lines of the registration page.
 
 > @TevfikOzbilgin
 
@@ -44,7 +60,20 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
+
 ###### R93
+> If the user is already registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+###### R94
 > While the user is logged in, the user should reach all the stroies and users in timeCircle.
 
 > @TevfikOzbilgin
