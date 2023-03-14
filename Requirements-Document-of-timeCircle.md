@@ -85,8 +85,10 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R01
-> timeCircle must store user information consist of name, surname, and user name.
+##User
+
+###### R40
+> timeCircle must store user information consist of name, surname, user name and email.
 
 > @TevfikOzbilgin
 
@@ -97,7 +99,21 @@ The document is being prepared to show the requirements of the project using EAR
 > not completed
 
 
-###### R02
+###### R41
+> User could upload their personal photos to their profile.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> not completed
+
+
+## Event:
+
+###### R70
 > timeCircle must store dates of multiple events for a single user.
 
 > @TevfikOzbilgin
