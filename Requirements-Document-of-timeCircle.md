@@ -18,7 +18,7 @@ The document is being prepared to show the requirements of the project using EAR
 ## Requirements
 
 #### Section 1: Registration % Login
-###### R01
+###### R101
 > When user lands to the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
 
 > @TevfikOzbilgin
@@ -32,7 +32,7 @@ The document is being prepared to show the requirements of the project using EAR
 > registration, login
 
 
-###### R02
+###### R102
 > If the user is not registered then is asked to register first via clicking the button writing 'be a timeCircler' on it.
 
 > @TevfikOzbilgin
@@ -46,7 +46,7 @@ The document is being prepared to show the requirements of the project using EAR
 > registration
 
 
-###### R03
+###### R103
 > While registration the user must provide name, surname, email, password informations in the correct lines of the registration page.
 
 > @TevfikOzbilgin
@@ -61,7 +61,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R04
+###### R104
 > When user wants to edit user info, timeCircle gets new user info on edit user info page.
 
 > @TevfikOzbilgin
@@ -75,7 +75,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user info, user page
 
 
-###### R05
+###### R105
 > If the user is already registered then is asked to login using user name and password.
 
 > @TevfikOzbilgin
@@ -89,7 +89,7 @@ The document is being prepared to show the requirements of the project using EAR
 > registration, login
 
 
-###### R06
+###### R106
 > While the user is logged in, the user should reach all the stroies and users in timeCircle.
 
 > @TevfikOzbilgin
@@ -104,7 +104,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 #### Section 2: User
-###### R07
+###### R207
 > timeCircle must store user information consist of name, surname, user name and email.
 
 > @TevfikOzbilgin
@@ -119,7 +119,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R08
+###### R208
 > User could upload their personal photos to their profile.
 
 > @TevfikOzbilgin
@@ -135,7 +135,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 #### Section 3: Event
-###### R09
+###### R309
 > timeCircle must store dates of multiple events for a single user.
 
 > @TevfikOzbilgin
@@ -149,7 +149,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user, event, multiple events
 
 
-###### R10
+###### R310
 > Every event must have one title.
 
 > @TevfikOzbilgin
@@ -164,7 +164,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R11
+###### R311
 > timeCircle should store multiple pictures for a single event.
 
 > @TevfikOzbilgin
@@ -179,7 +179,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R12
+###### R312
 > Every event must have at least one location information.
 
 > @TevfikOzbilgin
@@ -194,7 +194,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R13
+###### R313
 > Every event in timeCircle must have at least one time information.
 
 > @TevfikOzbilgin
@@ -208,7 +208,7 @@ The document is being prepared to show the requirements of the project using EAR
 > event, time
 
 
-###### R14
+###### R314
 > Events must store and show voice records if provided by the user.
 
 > @TevfikOzbilgin
@@ -222,7 +222,7 @@ The document is being prepared to show the requirements of the project using EAR
 > event, voice record
 
 
-###### R15
+###### R315
 > Events must store and show videos if provided by the user.
 
 > @TevfikOzbilgin
@@ -236,7 +236,7 @@ The document is being prepared to show the requirements of the project using EAR
 > event, video
 
 
-###### R16
+###### R316
 > Events must store and show pictures if provided by the user.
 
 > @TevfikOzbilgin
@@ -250,7 +250,7 @@ The document is being prepared to show the requirements of the project using EAR
 > event, picture
 
 
-###### R17
+###### R317
 > Events must store and show sketches if provided by the user.
 
 > @TevfikOzbilgin
@@ -265,7 +265,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R18
+###### R318
 > Events could store and show age information if provided by the user.
 
 > @TevfikOzbilgin
@@ -279,7 +279,7 @@ The document is being prepared to show the requirements of the project using EAR
 > event, age
 
 
-###### R19
+###### R319
 > Events in timeCircle should allow user to tag other users.
 
 > @TevfikOzbilgin
@@ -294,7 +294,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R20
+###### R320
 > Events could allow user to express their feelings from a set of emojies.
 
 > @TevfikOzbilgin
@@ -309,7 +309,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R21
+###### R321
 > Events could allow user to blog their momories.
 
 > @TevfikOzbilgin
@@ -323,7 +323,7 @@ The document is being prepared to show the requirements of the project using EAR
 > event, blog
 
 
-###### R22
+###### R322
 > Events could allow user to express 'how you feel about it now?' from a set of emojies.
 
 > @TevfikOzbilgin
@@ -338,7 +338,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R23
+###### R323
 > Users must be able to respond to events.
 
 > @TevfikOzbilgin
@@ -353,7 +353,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 #### Section 4: Features
-###### R24
+###### R424
 > Users must be able to follow other users by using follow button.
 
 > @TevfikOzbilgin
@@ -368,7 +368,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 
-###### R25
+###### R425
 > Users must be able to search for other users on searchbox.
 
 > @TevfikOzbilgin
@@ -382,7 +382,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user, search, search user
 
 
-###### R26
+###### R426
 > Users must be able to search for events by keywords on searchbox.
 
 > @TevfikOzbilgin
@@ -396,7 +396,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user, search, search event
 
 
-###### R27
+###### R427
 > Users must be able to like events by using like button.
 
 > @TevfikOzbilgin
@@ -410,7 +410,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user, like
 
 
-###### R28
+###### R428
 > Users must see their own events using my stories feature.
 
 > @TevfikOzbilgin
@@ -425,7 +425,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 #### Section 5: Misuse
-###### R29
+###### R529
 > Users must be able to report unwanted content by using 'report event' button.
 
 > @TevfikOzbilgin
@@ -439,7 +439,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user, event, report
 
 
-###### R30
+###### R530
 > If an event get 5 reports then timeCircle blocks the owner of that event.
 
 > @TevfikOzbilgin
