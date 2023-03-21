@@ -240,7 +240,7 @@ and **last two letters** denotes the number of the requirement in total
 
 
 ###### R314
-> Every story in timeCircle must have at least one time information.
+> Every story in timeCircle must have at least one time information with xx, -x, x-, and x-x definitions.
 >
 > @TevfikOzbilgin
 >
