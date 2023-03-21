@@ -154,7 +154,7 @@ The document is being prepared to show the requirements of the project using EAR
 > user information, edit
 
 
-###### R208
+###### R210
 > User must be able to add multiple stories.
 
 > @TevfikOzbilgin
