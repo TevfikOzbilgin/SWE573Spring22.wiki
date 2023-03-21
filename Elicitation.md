@@ -1,10 +1,12 @@
-1. When was the time for this memory of yours?
-2. What was your age?
-3. Who were there with you?
-4. How do you feel when you remember this memory?
-5. What happenedthat day?
-6. How that day ended?
-7. Do you remember about the weather?
-8. Do you have the same feelings for now?
-9. Do you want to be at the same place again?
+Elicitation questions for the customer:
+
+1. What is the aim of the product?
+2. Can you describe the product you want?
+3. What it will be used for?
+4. What kind of informtions should we get from a user?
+5. Shall we provide age info of a user?
+6. What information should we provide for a story?
+7. Shall we put photographs for stories?
+8. How will we put time information of a story?
+9. What features do you expect?
 
