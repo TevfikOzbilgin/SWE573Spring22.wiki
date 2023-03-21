@@ -1,0 +1,1 @@
+This part will be filled with mockups of the project
