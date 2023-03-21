@@ -4,6 +4,12 @@
 
 ## Goals and Objectives
 
+1. Storing personal memories.
+2. Documenting history and culture.
+3. Fostering community engagement.
+4. Providing resources.
+
+
 ## Assumptions and Constraints
 The document is being prepared to show the requirements of the project using EARS template and MOSCOW technique.
 
