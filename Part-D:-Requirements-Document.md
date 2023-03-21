@@ -169,39 +169,26 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 > user, story
 
 
-#### Section 3: Event
+#### Section 3: Stories
 ***
-###### R309
-> timeCircle must store dates of multiple events for a single user.
->
-> @TevfikOzbilgin
->
-> v1.0
->
-> 13.03.23
->
-> completed
->
-> user, event, multiple events
-
 
 ###### R310
-> Every event must have one title.
+> Every story must have one title.
 >
 > @TevfikOzbilgin
 >
 > v1.0
 >
-> 13.03.23
+> 20.03.23
 >
 > completed
 >
-> event, title
+> story, title
 
 
 
 ###### R311
-> timeCircle should store multiple pictures for a single event.
+> timeCircle must be able to store multiple pictures for a single story.
 >
 > @TevfikOzbilgin
 >
@@ -211,41 +198,41 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 >
 > completed
 >
-> event, picture
+> story, picture
 
 
 
 ###### R312
-> Every event must have at least one location information.
+> Every story must have at least one location information.
 
 > @TevfikOzbilgin
 
 > v1.0
 
-> 13.03.23
+> 21.03.23
 
 > completed
 
-> event, location
+> story, location
 
 
 
 ###### R313
-> Every event in timeCircle must have at least one time information.
+> Every story in timeCircle must have at least one time information.
 
 > @TevfikOzbilgin
 
-> v1.0
+> v1.3
 
 > 13.03.23
 
 > completed
 
-> event, time
+> story, time
 
 
 ###### R314
-> Events must store and show voice records if provided by the user.
+> Stories must store and show voice records if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -255,11 +242,11 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 > completed
 
-> event, voice record
+> story, voice record
 
 
 ###### R315
-> Events must store and show videos if provided by the user.
+> Stories must store and show videos if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -269,11 +256,11 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 > completed
 
-> event, video
+> story, video
 
 
 ###### R316
-> Events must store and show pictures if provided by the user.
+> Stories must store and show pictures if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -283,11 +270,11 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 > completed
 
-> event, picture
+> story, picture
 
 
 ###### R317
-> Events must store and show sketches if provided by the user.
+> Stories must store and show sketches if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -297,12 +284,12 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 > completed
 
-> event, sketch
+> story, sketch
 
 
 
 ###### R318
-> Events could store and show age information if provided by the user.
+>Stories could store and show age information if provided by the user.
 
 > @TevfikOzbilgin
 
@@ -312,11 +299,11 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 > completed
 
-> event, age
+> story, age
 
 
 ###### R319
-> Events in timeCircle should allow user to tag other users.
+> Stories in timeCircle should allow user to tag other users.
 
 > @TevfikOzbilgin
 
@@ -326,12 +313,12 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 > completed
 
-> event, tag
+> story, tag
 
 
 
 ###### R320
-> Events could allow user to express their feelings from a set of emojies.
+> Stories could allow user to express their feelings from a set of emojies.
 
 > @TevfikOzbilgin
 
@@ -341,124 +328,123 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 > completed
 
-> event, feeling
+> story, feeling
 
 
 
 ###### R321
-> Events could allow user to blog their momories.
-
+> Stories could allow user to blog their momories.
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
 
-> event, blog
+> story, blog
 
 
 ###### R322
-> Events could allow user to express 'how you feel about it now?' from a set of emojies.
-
+> Stories could allow user to express 'how you feel about it now?' from a set of emojies.
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
-> event, feeling
+>
+> story, feeling
 
 
 
 ###### R323
-> Users must be able to respond to events.
-
+> Users must be able to respond to stories.
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
-> event, respond
+>
+> story, respond
 
 
 
 #### Section 4: Features
 ***
 ###### R424
-> Users must be able to follow other users by using follow button.
-
+> Users must be able to follow other users.
+>
 > @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
+>
+> v1.1
+>
+> 17.03.23
+>
 > completed
-
+>
 > user, follow
 
 
 
 ###### R425
-> Users must be able to search for other users on searchbox.
-
+> Users must be able to search for other users.
+>
 > @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
+>
+> v1.2
+>
+> 16.03.23
+>
 > completed
-
+>
 > user, search, search user
 
 
 ###### R426
-> Users must be able to search for events by keywords on searchbox.
-
+> Users must be able to search for stories by keywords on searchbox.
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
-> user, search, search event
+>
+> user, search, search story
 
 
 ###### R427
-> Users must be able to like events by using like button.
-
+> Users must be able to like stories.
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user, like
 
 
 ###### R428
-> Users must see their own events using my stories feature.
-
+> Users must see their own stories using 'my stories' feature.
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user, myStories
 
 
@@ -466,28 +452,27 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 #### Section 5: Misuse
 ***
 ###### R529
-> Users must be able to report unwanted content by using 'report event' button.
-
+> Users must be able to report unwanted content.
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
-> user, event, report
+>
+> user, story, report
 
 
 ###### R530
-> If an event get 5 reports then timeCircle blocks the owner of that event.
-
+> If an event get 5 reports then timeCircle blocks the owner of that story.
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user, block
