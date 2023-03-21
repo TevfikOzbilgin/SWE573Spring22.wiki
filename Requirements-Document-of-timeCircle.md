@@ -25,88 +25,85 @@ The project will be developed by @TevfikOzbilgin since it is a individual projec
 ***
 ###### R101
 > If a user is not registered to timeCircler, it can not use the system.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.1
-
+>
 > 21.03.23
-
+>
 > completed
-
+>
 > registration
 
 
 ###### R102
 > While registration the user must provide name, surname, email, password informations.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.1
-
+>
 > 21.03.23
-
+>
 > completed
-
+>
 > registration
 
 
 ###### R103
 > Usernames must be unique.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.1
-
+>
 > 20.03.23
-
+>
 > completed
-
+>
 > user
 
 
 ###### R104
 > Emails of all users must be unique.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.2
-
+>
 > 18.03.23
-
+>
 > completed
-
+>
 > user
 
 
 
 ###### R105
 > If the user is already registered then is asked to login using username and password.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.1
-
+>
 > 18.03.23
-
+>
 > completed
-
+>
 > registration, login
-
-
-
 
 ###### R106
 > While the user is logged in, the user should reach all the stroies and users in timeCircle.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.1
-
+>
 > 20.03.23
-
+>
 > completed
-
+>
 > registration, login
 
 #### Section 2: User
@@ -114,59 +111,59 @@ The project will be developed by @TevfikOzbilgin since it is a individual projec
 
 ###### R207
 > timeCircle must store user information consist of name, surname, username and email.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user information
 
 
 
 ###### R208
 > User could upload their one personal photo to their profile.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user information, picture
 
 
 
 ###### R209
 > If user wants to edit their own user information, it should change any of the provided information.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user information, edit
 
 
 ###### R210
 > User must be able to add multiple stories.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user, story
 
 
@@ -174,44 +171,44 @@ The project will be developed by @TevfikOzbilgin since it is a individual projec
 ***
 ###### R309
 > timeCircle must store dates of multiple events for a single user.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > user, event, multiple events
 
 
 ###### R310
 > Every event must have one title.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > event, title
 
 
 
 ###### R311
 > timeCircle should store multiple pictures for a single event.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > event, picture
 
 
