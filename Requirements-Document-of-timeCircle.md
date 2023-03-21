@@ -1,14 +1,14 @@
 ## About This Document
 
 ## Project Information
-## Goals and Objectives
-## Assumptions and Constraints
-## Glossary
-**User:** The person using the system.
 
+## Goals and Objectives
+
+## Assumptions and Constraints
 The document is being prepared to show the requirements of the project using EARS template and MOSCOW technique.
 
-
+## Glossary
+**User:** The person using the system.
 
 ***
 ## Requirements
