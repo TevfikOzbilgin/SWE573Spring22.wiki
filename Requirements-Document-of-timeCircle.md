@@ -1,14 +1,8 @@
-
-# Requirements Document of timeCircle
-
-
-***
-
 ## About This Document
 
-###### Project Information
-###### Goals and Objectives
-###### Assumptions and Constraints
+## Project Information
+## Goals and Objectives
+## Assumptions and Constraints
 ## Glossary
 **User:** The person using the system.
 
