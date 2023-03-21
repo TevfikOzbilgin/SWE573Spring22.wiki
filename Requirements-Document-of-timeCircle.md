@@ -7,6 +7,9 @@
 ## Assumptions and Constraints
 The document is being prepared to show the requirements of the project using EARS template and MOSCOW technique.
 
+## Team Members
+The project will be developed by @TevfikOzbilgin since it is a individual project this term.
+
 ## Glossary
 **User:** The person using the system.
 
