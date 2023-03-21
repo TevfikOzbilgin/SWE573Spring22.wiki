@@ -6,7 +6,7 @@
 
 1. Storing personal memories.
 2. Documenting history and culture.
-3. Fostering community engagement.
+3. Community engagement.
 4. Providing resources.
 
 
