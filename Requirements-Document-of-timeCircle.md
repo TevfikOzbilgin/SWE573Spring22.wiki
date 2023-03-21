@@ -22,49 +22,75 @@ The document is being prepared to show the requirements of the project using EAR
 #### Section 1: Registration & Login
 ***
 ###### R101
-> When user lands on the main page, it must ask user to login or register to the system via clicking one of two buttons 'log in' and 'be a timeCircler'.
+> If a user is not registered to timeCircler, it can not use the system.
 
 > @TevfikOzbilgin
 
-> v1.0
+> v1.1
 
-> 13.03.23
+> 21.03.23
 
 > completed
 
-> registration, login
+> register
 
 
-###### R103
-> While registration the user must provide name, surname, email, password informations in the correct lines of the registration page.
+###### R102
+> While registration the user must provide name, surname, email, password informations.
 
 > @TevfikOzbilgin
 
-> v1.0
+> v1.1
 
-> 13.03.23
+> 21.03.23
 
 > completed
 
 > registration
 
 
+###### R103
+> Usernames must be unique.
 
+> @TevfikOzbilgin
+
+> v1.1
+
+> 20.03.23
+
+> completed
+
+> user
+
+
+###### R104
+> Emails of all users must be unique.
+> @TevfikOzbilgin
+
+> v1.2
+
+> 18.03.23
+
+> completed
+
+> user
 
 
 
 ###### R105
-> If the user is already registered then is asked to login using user name and password.
+> If the user is already registered then is asked to login using username and password.
 
 > @TevfikOzbilgin
 
-> v1.0
+> v1.1
 
-> 13.03.23
+> 18.03.23
 
 > completed
 
 > registration, login
+
+
 
 
 ###### R106
@@ -72,14 +98,13 @@ The document is being prepared to show the requirements of the project using EAR
 
 > @TevfikOzbilgin
 
-> v1.0
+> v1.1
 
-> 13.03.23
+> 20.03.23
 
 > completed
 
 > registration, login
-
 
 #### Section 2: User
 ***
