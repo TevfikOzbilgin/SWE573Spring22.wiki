@@ -65,6 +65,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 ###### R104
 > Emails of all users must be unique.
+
 > @TevfikOzbilgin
 
 > v1.2
