@@ -12,6 +12,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 ## Team Members
 The project will be developed by @TevfikOzbilgin since it is a individual project this term.
+
 As a role of the customer, @uskudarli is another stakeholder of the project.
 
 ## Glossary
