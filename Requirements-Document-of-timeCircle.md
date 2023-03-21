@@ -32,7 +32,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 > completed
 
-> register
+> registration
 
 
 ###### R102
@@ -109,8 +109,9 @@ The document is being prepared to show the requirements of the project using EAR
 
 #### Section 2: User
 ***
+
 ###### R207
-> timeCircle must store user information consist of name, surname, user name and email.
+> timeCircle must store user information consist of name, surname, username and email.
 
 > @TevfikOzbilgin
 
@@ -125,7 +126,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R208
-> User could upload their personal photos to their profile.
+> User could upload their one personal photo to their profile.
 
 > @TevfikOzbilgin
 
@@ -140,7 +141,7 @@ The document is being prepared to show the requirements of the project using EAR
 
 
 ###### R209
-> When user wants to edit user info, timeCircle gets new user info on edit user info page.
+> If user wants to edit their own user information, it should change any of the provided information.
 
 > @TevfikOzbilgin
 
@@ -150,8 +151,21 @@ The document is being prepared to show the requirements of the project using EAR
 
 > completed
 
-> user info, user page
+> user information, edit
 
+
+###### R208
+> User must be able to add multiple stories.
+
+> @TevfikOzbilgin
+
+> v1.0
+
+> 13.03.23
+
+> completed
+
+> user, story
 
 
 #### Section 3: Event
