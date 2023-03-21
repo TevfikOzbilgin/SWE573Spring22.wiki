@@ -13,5 +13,6 @@ Figure 2: GUI of registration page
 Figure 3: GUI of user information page
 
 ![yy](https://user-images.githubusercontent.com/126596761/226625841-718310ac-b06f-4be6-a0fa-b81bfafb6676.jpg)
+
 Figure 4: GUI of story page
 
