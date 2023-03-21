@@ -4,10 +4,11 @@ This document is prepared to identify the requirement issues of the timeCircle p
 
 ## Goals and Objectives
 
-1. Storing personal memories.
-2. Documenting history and culture.
-3. Community engagement.
-4. Providing resources.
+1. Identify how to store personal memories.
+2. How to document history and culture.
+3. Understanding customer needs.
+4. Set the scope, constraints and limitations of the product.
+
 
 ## Assumptions and Constraints
 The document is being prepared to show the requirements of the project using EARS template and MOSCOW technique.
