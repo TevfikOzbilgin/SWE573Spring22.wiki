@@ -21,6 +21,18 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 ## Glossary
 **User:** The person using the system.
 
+**Story:** The event told by a user.
+
+
+
+**Numbering Denotation of Requirements:**
+
+R - implies it is a requirement
+
+first letter denotes the section
+
+and last two letters denotes the number of the requirement in total
+
 ## Requirements
 
 #### Section 1: Registration & Login
