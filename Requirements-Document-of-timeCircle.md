@@ -1,5 +1,7 @@
 ## About This Document
 
+This document is prepared to identify the requirement issues of the timeCircle project. It is based on the customer involvement and the necessities of her, and verify clear knowledge about the use of the product. The design of the project will be based on the requirements in this document and be released as a nother document following this one.
+
 ## Goals and Objectives
 
 1. Storing personal memories.
