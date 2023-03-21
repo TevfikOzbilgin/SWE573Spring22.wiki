@@ -27,11 +27,21 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 **Numbering Denotation of Requirements:**
 
-R - implies it is a requirement
+**R** implies it is a requirement
 
-first letter denotes the section
+**first letter** denotes the section
 
-and last two letters denotes the number of the requirement in total
+and **last two letters** denotes the number of the requirement in total
+
+**Timing Notations:**
+
+**x-x** between two times
+
+**-x**  before a time
+
+**x-**  after a time
+
+**xx**   an exact time
 
 ## Requirements
 
