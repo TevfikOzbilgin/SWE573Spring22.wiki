@@ -172,7 +172,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 #### Section 3: Stories
 ***
 
-###### R310
+###### R311
 > Every story must have one title.
 >
 > @TevfikOzbilgin
@@ -187,7 +187,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 
 
-###### R311
+###### R312
 > timeCircle must be able to store multiple pictures for a single story.
 >
 > @TevfikOzbilgin
@@ -202,137 +202,137 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 
 
-###### R312
+###### R313
 > Every story must have at least one location information.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 21.03.23
-
+>
 > completed
-
+>
 > story, location
 
 
 
-###### R313
+###### R314
 > Every story in timeCircle must have at least one time information.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.3
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > story, time
 
 
-###### R314
+###### R315
 > Stories must store and show voice records if provided by the user.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > story, voice record
 
 
-###### R315
+###### R316
 > Stories must store and show videos if provided by the user.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > story, video
 
 
-###### R316
+###### R317
 > Stories must store and show pictures if provided by the user.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > story, picture
 
 
-###### R317
+###### R318
 > Stories must store and show sketches if provided by the user.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > story, sketch
 
 
 
-###### R318
+###### R319
 >Stories could store and show age information if provided by the user.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > story, age
 
 
-###### R319
+###### R320
 > Stories in timeCircle should allow user to tag other users.
-
+>
 > @TevfikOzbilgin
-
-> v1.0
-
-> 13.03.23
-
+>
+> v1.2
+>
+> 15.03.23
+>
 > completed
-
+>
 > story, tag
 
 
 
-###### R320
+###### R321
 > Stories could allow user to express their feelings from a set of emojies.
-
+>
 > @TevfikOzbilgin
-
+>
 > v1.0
-
+>
 > 13.03.23
-
+>
 > completed
-
+>
 > story, feeling
 
 
 
-###### R321
+###### R322
 > Stories could allow user to blog their momories.
 >
 > @TevfikOzbilgin
@@ -346,7 +346,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 > story, blog
 
 
-###### R322
+###### R323
 > Stories could allow user to express 'how you feel about it now?' from a set of emojies.
 >
 > @TevfikOzbilgin
@@ -361,7 +361,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 
 
-###### R323
+###### R324
 > Users must be able to respond to stories.
 >
 > @TevfikOzbilgin
@@ -378,7 +378,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 #### Section 4: Features
 ***
-###### R424
+###### R425
 > Users must be able to follow other users.
 >
 > @TevfikOzbilgin
@@ -393,7 +393,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 
 
-###### R425
+###### R426
 > Users must be able to search for other users.
 >
 > @TevfikOzbilgin
@@ -407,7 +407,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 > user, search, search user
 
 
-###### R426
+###### R427
 > Users must be able to search for stories by keywords on searchbox.
 >
 > @TevfikOzbilgin
@@ -421,7 +421,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 > user, search, search story
 
 
-###### R427
+###### R428
 > Users must be able to like stories.
 > @TevfikOzbilgin
 >
@@ -434,7 +434,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 > user, like
 
 
-###### R428
+###### R429
 > Users must see their own stories using 'my stories' feature.
 >
 > @TevfikOzbilgin
@@ -451,7 +451,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 
 #### Section 5: Misuse
 ***
-###### R529
+###### R530
 > Users must be able to report unwanted content.
 > @TevfikOzbilgin
 >
@@ -464,7 +464,7 @@ As a role of the customer, @uskudarli is another stakeholder of the project.
 > user, story, report
 
 
-###### R530
+###### R531
 > If an event get 5 reports then timeCircle blocks the owner of that story.
 >
 > @TevfikOzbilgin
