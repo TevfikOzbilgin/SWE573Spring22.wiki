@@ -19,7 +19,6 @@ The project will be developed by @TevfikOzbilgin since it is a individual projec
 ## Glossary
 **User:** The person using the system.
 
-***
 ## Requirements
 
 #### Section 1: Registration & Login
